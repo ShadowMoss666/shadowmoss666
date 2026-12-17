@@ -17,6 +17,7 @@ Mi nombre es Luca, soy Técnico Universitario en Informática y estudiante inter
 - .Net
 
 ## 🖥️ Proyectos destacados
+- [CompuYa] (Repositorio Privado): Proyecto del que participé como QA Tester y como FrontEnd Developer
 - [Juego de silabas en python] (https://github.com/ShadowMoss666/juegoDeSilabasPY.git)
 - [Juego de Naves] (https://github.com/ShadowMoss666/AstroMegaShip)
 - [Juego de Monos] (https://github.com/ShadowMoss666/monkeyBros)
