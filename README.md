@@ -36,7 +36,7 @@
 | :--- | :--- | :---: |
 | **CompuYa** | Plataforma web / sistema de gestión orientado a logística y tecnología. | [Ver código](https://github.com/ShadowMoss666/CompuYa) |
 | **Gestor de Entregas (Amazing)** | Sistema en Java con POO, herencia, polimorfismo y gestión eficiente de paquetes y transportes. | [Ver código](https://github.com/ShadowMoss666/EmpresaAmazing) |
-| **Gestor de BD de Cine** | Modelado, gestión y consultas sobre base de datos para un complejo de cines. | [Ver código](https://github.com/ShadowMoss666/ComplejoDeCines) |
+| **Gestor de BD de Cine** | Modelado, gestión y consultas sobre base de datos para un complejo de cines. | [Ver código](https://github.com/ShadowMoss666/ComplejoCine.git) |
 | **Juego de Sílabas** | Juego interactivo desarrollado en Python enfocado en lógica y manejo de texto. | [Ver código](https://github.com/ShadowMoss666/juegoDeSilabasPY) |
 | **AstroMegaShip** | Juego de naves desarrollado con enfoque en mecánicas, colisiones y programación estructurada. | [Ver código](https://github.com/ShadowMoss666/AstroMegaShip) |
 | **Monkey Bros** | Videojuego con lógica de movimiento, niveles y gestión de eventos. | [Ver código](https://github.com/ShadowMoss666/monkeyBros) |
