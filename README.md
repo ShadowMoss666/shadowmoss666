@@ -1,5 +1,5 @@
 ## Hola👋
-Soy estudiante de Licenciatura en Sistemas y Tecnicatura Universitaria en Informatica 
+Mi nombre es Luca, soy Técnico Universitario en Informática y estudiante intermedio de la Licenciatura en Sistemas 
 
 ## 🧰 Tecnologías que aprendí
 - Java
